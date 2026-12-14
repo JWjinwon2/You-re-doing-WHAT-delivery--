@@ -3,10 +3,16 @@ using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.Audio;
 using UnityEngine.Experimental.GlobalIllumination;
+using UnityEngine.UI;
 
 public class SoundManager : MonoBehaviour
 {
     public static SoundManager instance;
+
+    public GameObject smm;
+    public Scrollbar masterS;
+    public Scrollbar musicS;
+    public Scrollbar soundS;
 
     public float masterVol;
     public float musicVol;
@@ -72,20 +78,5 @@ public class SoundManager : MonoBehaviour
         audiosource.clip = loop;
         audiosource.loop = true;
         audiosource.Play();
-    }
-
-    public void SetMasterVolume(float level)
-    {
-        masterVol = level;
-    }
-
-    public void SetMusicVolume(float level)
-    {
-        musicVol = level;
-    }
-
-    public void SetSoundVolume(float level)
-    {
-        soundVol = level;
     }
 }
